@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f6f2" />
+  <title>Northstar — Personal finance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="signin" class="signin-screen">
+    <section class="signin-card">
+      <div class="brand brand-large"><span class="brand-mark">N</span><span>northstar</span></div>
+      <p class="eyebrow">PERSONAL FINANCE</p>
+      <h1>Your money,<br />in better focus.</h1>
+      <p class="muted signin-copy">Sign in to review budgets, transactions, bills, and savings goals.</p>
+      <form id="signin-form" class="form-stack">
+        <label>Email<input id="email" type="email" autocomplete="username" placeholder="you@example.com" required /></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required /></label>
+        <button class="button button-primary button-wide" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <p id="signin-error" class="error" role="alert"></p>
+      <div class="signin-foot"><span class="lock">⌑</span> Your session is protected by Supabase authentication.</div>
+    </section>
+    <div class="signin-aside"><div class="aside-orb orb-one"></div><div class="aside-orb orb-two"></div><div class="aside-content"><span class="eyebrow light-eyebrow">A CLEARER FINANCIAL PICTURE</span><h2>Small steps.<br />Steady progress.</h2><p>Make your day-to-day decisions with a little more confidence.</p><div class="aside-lines"><span></span><span></span><span></span></div></div></div>
+  </div>
+
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">N</span><span>northstar</span></div>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">▦</span> Overview</button>
+        <button class="nav-item owner-only" data-view="transactions"><span class="nav-icon">↗</span> Transactions</button>
+        <button class="nav-item owner-only" data-view="budgets"><span class="nav-icon">◷</span> Budgets</button>
+        <button class="nav-item owner-only" data-view="bills"><span class="nav-icon">▤</span> Bills &amp; recurring</button>
+        <button class="nav-item owner-only" data-view="goals"><span class="nav-icon">◎</span> Savings goals</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✳</div><strong>A steady plan wins</strong><p>Keep your records current to make your monthly review more useful.</p></div><button id="signout" class="signout"><span>↪</span> Sign out</button></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="breadcrumb">Personal finance <span>/</span> <strong id="crumb">Overview</strong></div><div class="topbar-right"><span id="connection-status" class="connection"><i></i> Connected</span><div class="user-chip"><div id="avatar" class="avatar">B</div><div><strong id="user-label">Account owner</strong><small id="role-label">Owner</small></div></div></div></header>
+      <div id="notice" class="notice hidden" role="status"></div>
+
+      <section class="view active" id="view-overview">
+        <div class="page-heading"><div><p class="eyebrow" id="today-label">YOUR FINANCIAL SNAPSHOT</p><h1 id="welcome">Good evening, Brighton</h1><p id="overview-subtitle" class="muted">Here’s how your money is moving this month.</p></div><button class="button button-primary owner-only" id="new-transaction">＋ New transaction</button></div>
+        <div id="owner-dashboard">
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-top"><span class="metric-label">Income this month</span><span class="metric-icon icon-mint">↗</span></div><div class="metric-value" id="metric-income">$0</div><div class="metric-foot"><span class="trend up">●</span> Posted income</div></article>
+            <article class="metric-card"><div class="metric-top"><span class="metric-label">Spending this month</span><span class="metric-icon icon-peach">↘</span></div><div class="metric-value" id="metric-spending">$0</div><div class="metric-foot">Across <strong id="spend-categories">0</strong> categories</div></article>
+            <article class="metric-card"><div class="metric-top"><span class="metric-label">Budget remaining</span><span class="metric-icon icon-lilac">◷</span></div><div class="metric-value" id="metric-remaining">$0</div><div class="metric-foot"><span id="budget-pace">—</span> of planned monthly spend</div></article>
+            <article class="metric-card"><div class="metric-top"><span class="metric-label">Savings progress</span><span class="metric-icon icon-sand">◎</span></div><div class="metric-value" id="metric-saved">$0</div><div class="metric-foot">Across <strong id="goal-count">0</strong> active goals</div></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel spending-panel"><div class="panel-heading"><div><h2>Spending by category</h2><p class="muted">Month to date · compared with your plan</p></div><button class="text-button" data-go="budgets">View budgets <span>→</span></button></div><div id="category-chart" class="category-chart"><div class="empty-state">Your category totals will appear here as you record transactions.</div></div></article>
+            <article class="panel bills-panel"><div class="panel-heading"><div><h2>Coming up</h2><p class="muted">Bills due soon</p></div><button class="icon-button owner-only" data-go="bills" aria-label="View bills">→</button></div><div id="upcoming-bills" class="bill-list"><div class="empty-state">No upcoming bills.</div></div></article>
+          </div>
+          <article class="panel recent-panel"><div class="panel-heading"><div><h2>Recent transactions</h2><p class="muted">The latest activity across your accounts</p></div><button class="text-button" data-go="transactions">All transactions <span>→</span></button></div><div class="table-wrap"><table><thead><tr><th>TRANSACTION</th><th>CATEGORY</th><th>ACCOUNT</th><th>DATE</th><th class="right">AMOUNT</th></tr></thead><tbody id="recent-rows"><tr><td colspan="5" class="table-empty">No transactions yet.</td></tr></tbody></table></div></article>
+        </div>
+        <div id="viewer-dashboard" class="hidden">
+          <div class="viewer-note"><span class="viewer-icon">◉</span><div><strong>Summary view</strong><p>Your role can see progress indicators, but not account details, transaction records, or exact financial amounts.</p></div></div>
+          <div class="metric-grid viewer-metrics"><article class="metric-card"><div class="metric-top"><span class="metric-label">Budget health</span><span class="metric-icon icon-mint">◷</span></div><div class="metric-value" id="viewer-budget-health">—</div><div class="metric-foot">Categories within their plan</div></article><article class="metric-card"><div class="metric-top"><span class="metric-label">Savings momentum</span><span class="metric-icon icon-lilac">◎</span></div><div class="metric-value" id="viewer-savings">—</div><div class="metric-foot">Average goal progress</div></article><article class="metric-card"><div class="metric-top"><span class="metric-label">Upcoming obligations</span><span class="metric-icon icon-peach">▤</span></div><div class="metric-value" id="viewer-bills">—</div><div class="metric-foot">Bills due in the next 30 days</div></article></div>
+          <article class="panel"><div class="panel-heading"><div><h2>Progress at a glance</h2><p class="muted">Private totals remain hidden in summary view.</p></div></div><div id="viewer-progress" class="progress-list"><div class="empty-state">Summary indicators will appear here.</div></div></article>
+        </div>
+      </section>
+
+      <section class="view" id="view-transactions"><div class="page-heading"><div><p class="eyebrow">YOUR ACTIVITY</p><h1>Transactions</h1><p class="muted">A clear record of money in and money out.</p></div><button class="button button-primary owner-only" id="new-transaction-2">＋ New transaction</button></div><article class="panel"><div class="filter-row"><div class="search-box"><span>⌕</span><input id="transaction-search" placeholder="Search transactions" /></div><select id="type-filter" aria-label="Filter by type"><option value="all">All activity</option><option value="expense">Expenses</option><option value="income">Income</option></select></div><div class="table-wrap"><table><thead><tr><th>TRANSACTION</th><th>CATEGORY</th><th>ACCOUNT</th><th>DATE</th><th>STATUS</th><th class="right">AMOUNT</th></tr></thead><tbody id="transactions-rows"><tr><td colspan="6" class="table-empty">No transactions yet.</td></tr></tbody></table></div></article></section>
+
+      <section class="view" id="view-budgets"><div class="page-heading"><div><p class="eyebrow">PLAN WITH INTENTION</p><h1>Budgets</h1><p class="muted">See how this month is tracking against your category plans.</p></div></div><div id="budget-cards" class="budget-grid"><div class="panel empty-state">No current budgets found.</div></div></section>
+      <section class="view" id="view-bills"><div class="page-heading"><div><p class="eyebrow">STAY A STEP AHEAD</p><h1>Bills &amp; recurring</h1><p class="muted">A simple view of what’s coming due.</p></div></div><article class="panel"><div class="table-wrap"><table><thead><tr><th>MERCHANT</th><th>DESCRIPTION</th><th>DUE DATE</th><th>STATUS</th><th class="right">EXPECTED</th></tr></thead><tbody id="bill-rows"><tr><td colspan="5" class="table-empty">No bills found.</td></tr></tbody></table></div></article></section>
+      <section class="view" id="view-goals"><div class="page-heading"><div><p class="eyebrow">BUILD TOWARD WHAT MATTERS</p><h1>Savings goals</h1><p class="muted">Watch your progress add up over time.</p></div></div><div id="goal-cards" class="goal-grid"><div class="panel empty-state">No savings goals yet.</div></div></section>
+    </main>
+  </div>
+
+  <dialog id="transaction-dialog" class="dialog-card"><form id="transaction-form" method="dialog"><div class="dialog-heading"><div><p class="eyebrow">RECORD ACTIVITY</p><h2>New transaction</h2><p class="muted">Add an income or expense to your finance records.</p></div><button type="button" class="icon-button close-dialog" aria-label="Close">×</button></div><div class="form-grid"><label>Type<select name="transaction_type" required><option value="expense">Expense</option><option value="income">Income</option></select></label><label>Amount<input name="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required /></label><label class="span-two">Description<input name="description" maxlength="120" placeholder="e.g. Weekly groceries" required /></label><label>Date<input name="transaction_date" type="date" required /></label><label>Account<select name="account_id" id="account-select" required><option value="">Choose account</option></select></label><label>Merchant<select name="merchant_id" id="merchant-select"><option value="">No merchant</option></select></label><label>Budget category<select name="budget_id" id="budget-select"><option value="">Uncategorized</option></select></label><label>Status<select name="status"><option value="posted">Posted</option><option value="pending">Pending</option></select></label></div><p id="form-error" class="error"></p><div class="dialog-actions"><button type="button" class="button button-quiet close-dialog">Cancel</button><button class="button button-primary" type="submit">Save transaction <span>→</span></button></div></form></dialog>
+</body>
+</html>
