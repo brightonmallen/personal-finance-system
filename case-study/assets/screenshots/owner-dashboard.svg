@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f6f2"/>
+<rect x="0" y="0" width="218" height="900" rx="0" fill="#ffffff"/>
+<rect x="25" y="23" width="38" height="38" rx="11" fill="#24694f"/>
+<text x="36" y="49" font-family="DM Sans,Arial,sans-serif" font-size="23" fill="#ffffff" font-weight="700">N</text>
+<text x="73" y="48" font-family="DM Sans,Arial,sans-serif" font-size="22" fill="#1d2622" font-weight="700">northstar</text>
+<text x="27" y="105" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="700">YOUR WORKSPACE</text>
+<rect x="16" y="110" width="186" height="42" rx="10" fill="#edf4ef"/>
+<text x="33" y="138" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#24694f" font-weight="600">▦</text>
+<text x="59" y="138" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="600">Overview</text>
+<text x="33" y="186" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">↗</text>
+<text x="59" y="186" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Transactions</text>
+<text x="33" y="234" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">◷</text>
+<text x="59" y="234" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Budgets</text>
+<text x="33" y="282" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">▤</text>
+<text x="59" y="282" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Bills &amp; recurring</text>
+<text x="33" y="330" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">◎</text>
+<text x="59" y="330" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Savings goals</text>
+<rect x="18" y="679" width="182" height="124" rx="12" fill="#f6f7f2"/>
+<text x="32" y="707" font-family="DM Sans,Arial,sans-serif" font-size="18" fill="#24694f" font-weight="700">✳</text>
+<text x="32" y="733" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="700">A steady plan wins</text>
+<text x="32" y="755" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Keep your records current</text>
+<text x="32" y="773" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">for a useful monthly review.</text>
+<text x="28" y="855" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="600">↪   Sign out</text>
+<rect x="218" y="0" width="1222" height="68" rx="0" fill="#ffffff"/>
+<text x="248" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">Personal finance</text>
+<text x="347" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">/</text>
+<text x="362" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Overview</text>
+<text x="1058" y="39" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#24694f" font-weight="600">●  Sample data</text>
+<rect x="1190" y="18" width="34" height="34" rx="17" fill="#e2f1e9"/>
+<text x="1201" y="41" font-family="DM Sans,Arial,sans-serif" font-size="15" fill="#24694f" font-weight="700">B</text>
+<text x="1238" y="32" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Brighton Allen</text>
+<text x="1238" y="49" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Account owner</text>
+<text x="250" y="111" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="700">SAMPLE RECORD SNAPSHOT · JANUARY 2026</text>
+<text x="250" y="153" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">Good afternoon, Brighton</text>
+<text x="250" y="178" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#79817c" font-weight="400">Here’s how your money is moving this month.</text>
+<rect x="1208" y="122" width="190" height="42" rx="9" fill="#24694f"/>
+<text x="1230" y="148" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#ffffff" font-weight="600">+  New transaction</text>
+<rect x="250" y="211" width="273" height="117" rx="14" fill="#ffffff"/>
+<text x="269" y="243" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="600">Income this month</text>
+<rect x="476" y="226" width="28" height="28" rx="9" fill="#e2f1e9"/>
+<text x="269" y="286" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$3,000</text>
+<text x="269" y="310" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Posted income</text>
+<rect x="542" y="211" width="273" height="117" rx="14" fill="#ffffff"/>
+<text x="561" y="243" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="600">Spending this month</text>
+<rect x="768" y="226" width="28" height="28" rx="9" fill="#f8e8df"/>
+<text x="561" y="286" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$2,086</text>
+<text x="561" y="310" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Across 8 categories</text>
+<rect x="834" y="211" width="273" height="117" rx="14" fill="#ffffff"/>
+<text x="853" y="243" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="600">Budget remaining</text>
+<rect x="1060" y="226" width="28" height="28" rx="9" fill="#eee9f7"/>
+<text x="853" y="286" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$36,414</text>
+<text x="853" y="310" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">5% of planned spend</text>
+<rect x="1126" y="211" width="273" height="117" rx="14" fill="#ffffff"/>
+<text x="1145" y="243" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="600">Savings progress</text>
+<rect x="1352" y="226" width="28" height="28" rx="9" fill="#f5efdc"/>
+<text x="1145" y="286" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$1,325</text>
+<text x="1145" y="310" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Across 10 active goals</text>
+<rect x="250" y="348" width="724" height="326" rx="14" fill="#ffffff"/>
+<text x="272" y="379" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Spending by category</text>
+<text x="272" y="400" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Month to date · compared with your plan</text>
+<text x="274" y="435" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Housing</text>
+<rect x="430" y="424" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="424" width="31.2" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="435" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$1,200</text>
+<text x="274" y="466" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Transportation</text>
+<rect x="430" y="455" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="455" width="15.6" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="466" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$500</text>
+<text x="274" y="497" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Groceries</text>
+<rect x="430" y="486" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="486" width="7.8" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="497" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$70</text>
+<text x="274" y="528" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Utilities</text>
+<rect x="430" y="517" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="517" width="11.7" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="528" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$120</text>
+<text x="274" y="559" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Dining</text>
+<rect x="430" y="548" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="548" width="7.8" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="559" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$65</text>
+<text x="274" y="590" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Health</text>
+<rect x="430" y="579" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="579" width="7.8" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="590" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$75</text>
+<text x="274" y="621" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Entertainment</text>
+<rect x="430" y="610" width="390" height="9" rx="5" fill="#edf0ec"/>
+<rect x="430" y="610" width="4" height="9" rx="5" fill="#24694f"/>
+<text x="865" y="621" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$15</text>
+<rect x="993" y="348" width="404" height="326" rx="14" fill="#ffffff"/>
+<text x="1015" y="379" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Coming up</text>
+<text x="1015" y="400" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Bills due soon</text>
+<rect x="1017" y="416" width="39" height="43" rx="9" fill="#f5f6f2"/>
+<text x="1027" y="436" font-family="DM Sans,Arial,sans-serif" font-size="15" fill="#1d2622" font-weight="700">10</text>
+<text x="1025" y="452" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Feb</text>
+<text x="1070" y="433" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">Green Basket Market</text>
+<text x="1070" y="452" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Grocery delivery fee</text>
+<text x="1335" y="439" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$12</text>
+<rect x="1017" y="492" width="39" height="43" rx="9" fill="#f5f6f2"/>
+<text x="1027" y="512" font-family="DM Sans,Arial,sans-serif" font-size="15" fill="#1d2622" font-weight="700">15</text>
+<text x="1025" y="528" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Feb</text>
+<text x="1070" y="509" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">Juniper Cafe</text>
+<text x="1070" y="528" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Restaurant event deposit</text>
+<text x="1335" y="515" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="600">$40</text>
+<rect x="250" y="694" width="1147" height="145" rx="14" fill="#ffffff"/>
+<text x="272" y="725" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Recent transactions</text>
+<text x="272" y="746" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">The latest activity across your accounts</text>
+<text x="275" y="770" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#1d2622" font-weight="400">Design project payment</text>
+<text x="580" y="770" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Income</text>
+<text x="752" y="770" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Daily Checking</text>
+<text x="962" y="770" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Feb 1</text>
+<text x="1314" y="770" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#24694f" font-weight="600">+$650.00</text>
+<line x1="275" y1="784" x2="1370" y2="784" stroke="#e8ebe6"/>
+</svg>

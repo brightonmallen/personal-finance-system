@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f6f2"/>
+<rect x="0" y="0" width="218" height="900" rx="0" fill="#ffffff"/>
+<rect x="25" y="23" width="38" height="38" rx="11" fill="#24694f"/>
+<text x="36" y="49" font-family="DM Sans,Arial,sans-serif" font-size="23" fill="#ffffff" font-weight="700">N</text>
+<text x="73" y="48" font-family="DM Sans,Arial,sans-serif" font-size="22" fill="#1d2622" font-weight="700">northstar</text>
+<text x="27" y="105" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="700">YOUR WORKSPACE</text>
+<rect x="16" y="110" width="186" height="42" rx="10" fill="#edf4ef"/>
+<text x="33" y="138" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#24694f" font-weight="600">▦</text>
+<text x="59" y="138" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="600">Overview</text>
+<text x="33" y="186" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">↗</text>
+<text x="59" y="186" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Transactions</text>
+<text x="33" y="234" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">◷</text>
+<text x="59" y="234" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Budgets</text>
+<text x="33" y="282" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">▤</text>
+<text x="59" y="282" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Bills &amp; recurring</text>
+<text x="33" y="330" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">◎</text>
+<text x="59" y="330" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Savings goals</text>
+<rect x="18" y="679" width="182" height="124" rx="12" fill="#f6f7f2"/>
+<text x="32" y="707" font-family="DM Sans,Arial,sans-serif" font-size="18" fill="#24694f" font-weight="700">✳</text>
+<text x="32" y="733" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="700">A steady plan wins</text>
+<text x="32" y="755" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Keep your records current</text>
+<text x="32" y="773" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">for a useful monthly review.</text>
+<text x="28" y="855" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="600">↪   Sign out</text>
+<rect x="218" y="0" width="1222" height="68" rx="0" fill="#ffffff"/>
+<text x="248" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">Personal finance</text>
+<text x="347" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">/</text>
+<text x="362" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Overview</text>
+<text x="1058" y="39" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#24694f" font-weight="600">●  Connected</text>
+<rect x="1190" y="18" width="34" height="34" rx="17" fill="#e2f1e9"/>
+<text x="1201" y="41" font-family="DM Sans,Arial,sans-serif" font-size="15" fill="#24694f" font-weight="700">S</text>
+<text x="1238" y="32" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Summary Viewer</text>
+<text x="1238" y="49" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Summary viewer</text>
+<text x="250" y="111" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="700">WEDNESDAY, DECEMBER 9, 2026</text>
+<text x="250" y="153" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">Good afternoon, Summary</text>
+<text x="250" y="178" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#79817c" font-weight="400">A privacy-safe view of overall progress.</text>
+<rect x="250" y="210" width="1147" height="70" rx="12" fill="#eaf2ed"/>
+<text x="272" y="239" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="700">◉  Summary view</text>
+<text x="272" y="260" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">This role sees progress indicators, not account details, transactions, or exact amounts.</text>
+<rect x="250" y="300" width="365" height="135" rx="14" fill="#ffffff"/>
+<text x="272" y="331" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Budget health</text>
+<text x="272" y="379" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">10 / 10</text>
+<text x="272" y="407" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Categories within their plan</text>
+<rect x="636" y="300" width="365" height="135" rx="14" fill="#ffffff"/>
+<text x="658" y="331" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Savings momentum</text>
+<text x="658" y="379" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">4%</text>
+<text x="658" y="407" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Average goal progress</text>
+<rect x="1022" y="300" width="365" height="135" rx="14" fill="#ffffff"/>
+<text x="1044" y="331" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Upcoming obligations</text>
+<text x="1044" y="379" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">0</text>
+<text x="1044" y="407" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Bills due in the next 30 days</text>
+<rect x="250" y="460" width="1147" height="270" rx="14" fill="#ffffff"/>
+<text x="272" y="491" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Progress at a glance</text>
+<text x="272" y="512" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Private totals remain hidden in summary view.</text>
+<text x="278" y="548" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="400">Categories within plan</text>
+<text x="1324" y="548" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="700">10 of 10</text>
+<line x1="278" y1="564" x2="1368" y2="564" stroke="#e8ebe6"/>
+<text x="278" y="602" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="400">Average savings goal progress</text>
+<text x="1324" y="602" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="700">4%</text>
+<line x1="278" y1="618" x2="1368" y2="618" stroke="#e8ebe6"/>
+<text x="278" y="656" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="400">Bills due in the next 30 days</text>
+<text x="1324" y="656" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="700">0</text>
+<line x1="278" y1="672" x2="1368" y2="672" stroke="#e8ebe6"/>
+</svg>

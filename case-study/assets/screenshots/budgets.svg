@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f6f2"/>
+<rect x="0" y="0" width="218" height="900" rx="0" fill="#ffffff"/>
+<rect x="25" y="23" width="38" height="38" rx="11" fill="#24694f"/>
+<text x="36" y="49" font-family="DM Sans,Arial,sans-serif" font-size="23" fill="#ffffff" font-weight="700">N</text>
+<text x="73" y="48" font-family="DM Sans,Arial,sans-serif" font-size="22" fill="#1d2622" font-weight="700">northstar</text>
+<text x="27" y="105" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="700">YOUR WORKSPACE</text>
+<text x="33" y="138" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">▦</text>
+<text x="59" y="138" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Overview</text>
+<text x="33" y="186" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">↗</text>
+<text x="59" y="186" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Transactions</text>
+<rect x="16" y="206" width="186" height="42" rx="10" fill="#edf4ef"/>
+<text x="33" y="234" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#24694f" font-weight="600">◷</text>
+<text x="59" y="234" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#24694f" font-weight="600">Budgets</text>
+<text x="33" y="282" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">▤</text>
+<text x="59" y="282" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Bills &amp; recurring</text>
+<text x="33" y="330" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#79817c" font-weight="600">◎</text>
+<text x="59" y="330" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#515953" font-weight="500">Savings goals</text>
+<rect x="18" y="679" width="182" height="124" rx="12" fill="#f6f7f2"/>
+<text x="32" y="707" font-family="DM Sans,Arial,sans-serif" font-size="18" fill="#24694f" font-weight="700">✳</text>
+<text x="32" y="733" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#1d2622" font-weight="700">A steady plan wins</text>
+<text x="32" y="755" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">Keep your records current</text>
+<text x="32" y="773" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">for a useful monthly review.</text>
+<text x="28" y="855" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="600">↪   Sign out</text>
+<rect x="218" y="0" width="1222" height="68" rx="0" fill="#ffffff"/>
+<text x="248" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">Personal finance</text>
+<text x="347" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#79817c" font-weight="400">/</text>
+<text x="362" y="41" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Budgets</text>
+<text x="1058" y="39" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#24694f" font-weight="600">●  Sample data</text>
+<rect x="1190" y="18" width="34" height="34" rx="17" fill="#e2f1e9"/>
+<text x="1201" y="41" font-family="DM Sans,Arial,sans-serif" font-size="15" fill="#24694f" font-weight="700">B</text>
+<text x="1238" y="32" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#1d2622" font-weight="600">Brighton Allen</text>
+<text x="1238" y="49" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">Account owner</text>
+<text x="250" y="111" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="700">PLAN WITH INTENTION</text>
+<text x="250" y="153" font-family="DM Sans,Arial,sans-serif" font-size="30" fill="#1d2622" font-weight="700">Budgets</text>
+<text x="250" y="178" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#79817c" font-weight="400">See how this month is tracking against your category plans.</text>
+<rect x="250" y="217" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="270" y="252" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Housing</text>
+<text x="270" y="302" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$1,200</text>
+<text x="270" y="323" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $15,000</text>
+<text x="465" y="252" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">8% used</text>
+<rect x="270" y="343" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="270" y="343" width="18.64" height="8" rx="5" fill="#24694f"/>
+<text x="270" y="381" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$15,000 annual plan</text>
+<text x="270" y="399" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="542" y="217" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="562" y="252" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Transportation</text>
+<text x="562" y="302" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$500</text>
+<text x="562" y="323" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $7,200</text>
+<text x="757" y="252" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">7% used</text>
+<rect x="562" y="343" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="562" y="343" width="16.31" height="8" rx="5" fill="#24694f"/>
+<text x="562" y="381" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$7,200 annual plan</text>
+<text x="562" y="399" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="834" y="217" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="854" y="252" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Groceries</text>
+<text x="854" y="302" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$70</text>
+<text x="854" y="323" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $6,000</text>
+<text x="1049" y="252" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">1% used</text>
+<rect x="854" y="343" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="854" y="343" width="4" height="8" rx="5" fill="#24694f"/>
+<text x="854" y="381" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$6,000 annual plan</text>
+<text x="854" y="399" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="1126" y="217" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="1146" y="252" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Utilities</text>
+<text x="1146" y="302" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$120</text>
+<text x="1146" y="323" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $2,400</text>
+<text x="1341" y="252" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">5% used</text>
+<rect x="1146" y="343" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="1146" y="343" width="11.65" height="8" rx="5" fill="#24694f"/>
+<text x="1146" y="381" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$2,400 annual plan</text>
+<text x="1146" y="399" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="250" y="462" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="270" y="497" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Dining</text>
+<text x="270" y="547" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$65</text>
+<text x="270" y="568" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $1,800</text>
+<text x="465" y="497" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">4% used</text>
+<rect x="270" y="588" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="270" y="588" width="9.32" height="8" rx="5" fill="#24694f"/>
+<text x="270" y="626" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$1,800 annual plan</text>
+<text x="270" y="644" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="542" y="462" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="562" y="497" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Health</text>
+<text x="562" y="547" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$75</text>
+<text x="562" y="568" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $1,200</text>
+<text x="757" y="497" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">6% used</text>
+<rect x="562" y="588" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="562" y="588" width="13.98" height="8" rx="5" fill="#24694f"/>
+<text x="562" y="626" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$1,200 annual plan</text>
+<text x="562" y="644" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="834" y="462" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="854" y="497" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Entertainment</text>
+<text x="854" y="547" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$15</text>
+<text x="854" y="568" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $900</text>
+<text x="1049" y="497" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">2% used</text>
+<rect x="854" y="588" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="854" y="588" width="4.66" height="8" rx="5" fill="#24694f"/>
+<text x="854" y="626" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$900 annual plan</text>
+<text x="854" y="644" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+<rect x="1126" y="462" width="273" height="214" rx="14" fill="#ffffff"/>
+<text x="1146" y="497" font-family="DM Sans,Arial,sans-serif" font-size="16" fill="#1d2622" font-weight="700">Other</text>
+<text x="1146" y="547" font-family="DM Sans,Arial,sans-serif" font-size="25" fill="#1d2622" font-weight="700">$41</text>
+<text x="1146" y="568" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#79817c" font-weight="400">of $1,000</text>
+<text x="1341" y="497" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#24694f" font-weight="600">4% used</text>
+<rect x="1146" y="588" width="233" height="8" rx="5" fill="#edf0ec"/>
+<rect x="1146" y="588" width="9.32" height="8" rx="5" fill="#24694f"/>
+<text x="1146" y="626" font-family="DM Sans,Arial,sans-serif" font-size="10" fill="#79817c" font-weight="400">$1,000 annual plan</text>
+<text x="1146" y="644" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#79817c" font-weight="400">Jan 1 – Dec 31, 2026</text>
+</svg>
