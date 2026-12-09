@@ -2,7 +2,7 @@
 
 ## Public app
 
-The public app is published from this repository’s GitHub Pages deployment. The Supabase project URL and publishable key are set in `config.js`.
+The public app is published at <https://brightonmallen.github.io/personal-finance-system/>. It uses the Supabase project URL and publishable key in `config.js`.
 
 ## Test logins
 
