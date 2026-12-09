@@ -8,8 +8,8 @@ The public app is published at <https://brightonmallen.github.io/personal-financ
 
 | User type | Username | Password |
 |---|---|---|
-| Account owner | `owner.demo@northstar.test` | `NorthstarOwner2026!` |
-| Summary viewer | `viewer.demo@northstar.test` | `NorthstarView2026!` |
+| Account owner | `accountowner@finance.com` | `owner!` |
+| Summary viewer | `summaryviewer@finance.com` | `viewer` |
 
 The Supabase access layer has been applied. Create these two Auth users in the Supabase dashboard with the credentials above; the database trigger assigns their roles in the separate `app_profiles` table. The summary viewer can access only count and percentage indicators; finance tables are protected by row-level security.
 
